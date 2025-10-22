@@ -1,0 +1,170 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Container */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar Profile */
+.profile {
+  padding: 20px;
+  background: #fff;
+  flex: 0 0 20%;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#profile-img {
+  width: 100%;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* Sidebar Menu */
+.IconsList {
+  list-style: none;
+}
+
+.IconsList li {
+  margin: 10px 0;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+  cursor: pointer;
+}
+
+.IconsList li h2 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  font-size: 18px;
+}
+.social-icons i:hover{
+    color: #007bff;
+}
+
+/* Main Portfolio */
+.portfolio {
+  flex: 1;
+  padding: 20px;
+}
+
+.portfolio h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Header list */
+.header-list {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.header-list span {
+  /* font-weight: bold; */
+  margin: 0 7px;
+}
+.header-list li {
+  margin: 5px;
+  padding: 6px 12px;
+  background: white;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-list li:hover {
+  background: #e3e3e3;
+}
+
+.header-list li.active {
+  background: #333;
+  color: #fff;
+}
+
+.header-list li.active i {
+  color: #fff;
+}
+
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.item {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+.item:hover {
+  transform: translateY(-5px);
+}
+
+.item img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.item h4 {
+  margin-bottom: 8px;
+}
+
+.item p {
+  font-size: 14px;
+  color: #555;
+  flex-grow: 1;
+}
+
+.item span {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Responsive */
+ @media (max-width: 500px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .profile {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
